@@ -1,0 +1,4 @@
+# Meaning
+Dash & Lily's Book of Dares by Rachel Cohn & David Levithan
+
+> "I don't think that meaning is something can be explained. You have to understand it on your own. It's like when you're starting to read. First, you learn the letters. Then, once you know what sounds the letters make, you use them to sound out words. You know that c-a-t leads to cat and d-o-g leads to dog. But then you have to make that extra leap, to understand that the word, the sound, the "cat" is connected to an actual cat, and that "dog" is connected to an actual dog. It's that leap, that understanding, that leads to meaning."
